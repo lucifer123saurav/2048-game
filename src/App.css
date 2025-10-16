@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Clear Sans', 'Helvetica Neue', Arial, sans-serif;
+  background: linear-gradient(135deg, #faf8ef 0%, #f2e9dc 100%);
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.container {
+  max-width: 600px;
+  width: 100%;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: 4rem;
+  font-weight: bold;
+  color: #776e65;
+  margin: 0;
+}
+
+/* Instructions */
+.instructions {
+  background-color: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.instructions p {
+  color: #776e65;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.instructions strong {
+  color: #000;
+}
+
+/* Mobile Hint */
+.mobile-hint {
+  text-align: center;
+  margin-top: 24px;
+  color: #8f7a66;
+  font-size: 0.875rem;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .title {
+    font-size: 3rem;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .instructions {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 2.5rem;
+  }
+
+  .app {
+    padding: 20px 10px;
+  }
+}

@@ -1,0 +1,15 @@
+.board {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  background-color: #bbada0;
+  border-radius: 12px;
+  margin: 0 auto;
+  width: fit-content;
+}
+
+.cell {
+  background-color: rgba(238, 228, 218, 0.35);
+  border-radius: 8px;
+  position: relative;
+}

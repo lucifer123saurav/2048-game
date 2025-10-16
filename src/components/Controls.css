@@ -1,0 +1,52 @@
+.controls {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.btn-restart {
+  background-color: #8f7a66;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-restart:hover {
+  background-color: #9f8a76;
+}
+
+.btn-restart:active {
+  background-color: #7f6a56;
+}
+
+.board-size-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.board-size-control label {
+  font-weight: bold;
+  color: #776e65;
+}
+
+.board-size-control select {
+  padding: 8px 12px;
+  border: 2px solid #bbada0;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  background-color: white;
+  cursor: pointer;
+  outline: none;
+}
+
+.board-size-control select:focus {
+  border-color: #8f7a66;
+}

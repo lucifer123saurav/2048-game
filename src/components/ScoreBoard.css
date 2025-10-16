@@ -1,0 +1,26 @@
+.scoreboard {
+  display: flex;
+  gap: 16px;
+}
+
+.score-box {
+  background-color: #bbada0;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-align: center;
+  min-width: 100px;
+}
+
+.score-label {
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: #eee4da;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.score-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+}
