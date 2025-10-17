@@ -8,6 +8,7 @@ interface BoardProps {
   size: number;
 }
 
+
 const Board: React.FC<BoardProps> = ({ board, size }) => {
   const getCellSize = () => {
     if (size === 3) return '120px';

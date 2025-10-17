@@ -12,8 +12,7 @@ const Controls: React.FC<ControlsProps> = ({ boardSize, onBoardSizeChange, onRes
     <div className="controls">
       <button onClick={onRestart} className="btn-restart">
         New Game
-      </button>
-      
+      </button>    
       <div className="board-size-control">
         <label htmlFor="board-size">Board Size:</label>
         <select

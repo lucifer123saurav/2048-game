@@ -12,6 +12,7 @@ const Tile: React.FC<TileProps> = ({ value, isNew, isMerged }) => {
   
   return (
     <div className={className}>
+        
       {value}
     </div>
   );

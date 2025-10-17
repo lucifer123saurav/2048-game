@@ -26,13 +26,12 @@ const App: React.FC = () => {
     boardSize: 4,
   });
 
-  // Make a move
   const makeMove = useCallback((direction: Direction) => {
     if (gameState.gameOver) return;
 
     const result = move(gameState.board, direction);
     
-    if (!result.moved) return; // No change, invalid move
+    if (!result.moved) return; // invalid move
 
     let newBoard = result.board;
     newBoard = addRandomTile(newBoard);
@@ -55,7 +54,6 @@ const App: React.FC = () => {
     });
   }, [gameState]);
 
-  // Handle keyboard input
   const handleKeyDown = useCallback((e: KeyboardEvent) => {
     if (gameState.gameOver) return;
 
@@ -107,13 +105,11 @@ const App: React.FC = () => {
   return (
     <div className="app">
       <div className="container">
-        {/* Header */}
         <div className="header">
           <h1 className="title">2048</h1>
           <ScoreBoard score={gameState.score} bestScore={gameState.bestScore} />
         </div>
 
-        {/* Instructions */}
         <div className="instructions">
           <p>
             <strong>How to play:</strong> Use arrow keys (↑ ↓ ← →) to move tiles. 
@@ -121,22 +117,18 @@ const App: React.FC = () => {
           </p>
         </div>
 
-        {/* Controls */}
         <Controls
           boardSize={gameState.boardSize}
           onBoardSizeChange={changeBoardSize}
           onRestart={restartGame}
         />
 
-        {/* Game Board */}
         <Board board={gameState.board} size={gameState.boardSize} />
 
-        {/* Mobile Hint */}
         <div className="mobile-hint">
-          <p>💡 Use arrow keys to play</p>
+          <p> Use arrow keys to play</p>
         </div>
 
-        {/* Game Over Modal */}
         {(gameState.gameOver || gameState.gameWon) && (
           <GameOverModal
             isWin={gameState.gameWon}
